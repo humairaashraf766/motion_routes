@@ -1,10 +1,13 @@
 name: motion_routes
-description: "A Flutter package providing smooth, customizable page transition animations: Fade, Slide, Scale, and Cube routes with a clean BuildContext API."
+description: A Flutter package providing smooth and customizable page transition animations including Fade, Slide, Scale, and Cube transitions with a simple BuildContext API.
 version: 1.0.0
-homepage: https://github.com/your-org/motion_routes
+
+homepage: https://github.com/humairaashraf766/motion_routes
+repository: https://github.com/humairaashraf766/motion_routes
+issue_tracker: https://github.com/humairaashraf766/motion_routes/issues
 
 environment:
-  sdk: ^3.0.0
+  sdk: ">=3.0.0 <4.0.0"
   flutter: ">=3.0.0"
 
 dependencies:
@@ -15,5 +18,3 @@ dev_dependencies:
   flutter_lints: ^5.0.0
   flutter_test:
     sdk: flutter
-
-flutter:
