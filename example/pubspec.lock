@@ -126,9 +126,10 @@ packages:
   motion_routes:
     dependency: "direct main"
     description:
-      path: ".."
-      relative: true
-    source: path
+      name: motion_routes
+      sha256: "88c2c5400e3fde9fc35c2884d5a3a0e50829374ecc9cac827e5175f29b517969"
+      url: "https://pub.dev"
+    source: hosted
     version: "1.0.0"
   path:
     dependency: transitive

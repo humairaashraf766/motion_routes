@@ -10,8 +10,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  motion_routes:
-    path: ../
+  # https://pub.dev/packages/motion_routes
+  motion_routes: ^1.0.0
 
 dev_dependencies:
   flutter_lints: ^5.0.0
